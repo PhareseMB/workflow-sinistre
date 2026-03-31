@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Environnement
+.env
+.env.local
+.env.production
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
